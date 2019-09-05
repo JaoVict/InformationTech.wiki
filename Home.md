@@ -2,4 +2,4 @@ Plataforma que oferece informações de produtos eletrônicos em geral, compara�
 
 _**RELATO DE REQUISITOS DOS USUÁRIOS**_
 
- USR01- **Como** entusiasta da plataforma, quero poder ter uma conta para facilitar o uso e navegação pelo site.
+ USR01- **Como** entusiasta da plataforma, **quero** poder ter uma conta para facilitar o uso e navegação pelo site.
